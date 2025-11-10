@@ -1,6 +1,8 @@
-package com.gildedrose;
+package com.gildedrose.Updater;
 
-public abstract class AbstractItemUpdater implements IUpdater{
+import com.gildedrose.Item;
+
+public abstract class AbstractItemUpdater implements IUpdater {
     protected void increaseQuality(Item item, int amount) {
         item.quality = Math.min(50, item.quality + amount);
     }

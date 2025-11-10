@@ -1,4 +1,6 @@
-package com.gildedrose;
+package com.gildedrose.Updater;
+
+import com.gildedrose.Item;
 
 public class DefaultItemUpdater extends AbstractItemUpdater {
     public void update(Item item) {

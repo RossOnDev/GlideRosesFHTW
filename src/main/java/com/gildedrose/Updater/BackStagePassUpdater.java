@@ -1,4 +1,6 @@
-package com.gildedrose;
+package com.gildedrose.Updater;
+
+import com.gildedrose.Item;
 
 public class BackStagePassUpdater extends AbstractItemUpdater {
     @Override
